@@ -1,0 +1,6 @@
+{
+  "name": "Focus · Pomodoro",
+  "description": "Minimal Pomodoro focus timer with task tracking, ambient soundscapes, and detailed focus statistics.",
+  "requestFramePermissions": [],
+  "majorCapabilities": ["MAJOR_CAPABILITY_SERVER_SIDE_GEMINI_API"]
+}
